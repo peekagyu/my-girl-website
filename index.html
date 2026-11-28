@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Favorite Girl 💗</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff6f7;
+  color: #704854;
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 15% 15%, #ffe1eb 0, transparent 25%),
+    radial-gradient(circle at 90% 80%, #fbdde7 0, transparent 25%),
+    #fff8f8;
+}
+
+.tag {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #b87991;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 8vw, 75px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #d67b9c;
+  font-style: italic;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #977581;
+  line-height: 1.8;
+  max-width: 450px;
+}
+
+.main-btn {
+  border: none;
+  padding: 15px 28px;
+  margin-top: 32px;
+  background: #d982a3;
+  color: white;
+  border-radius: 50px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .3s;
+  box-shadow: 0 8px 24px #e8b5c7aa;
+}
+
+.main-btn:hover {
+  transform: translateY(-3px);
+  background: #c86f91;
+}
+
+.decor {
+  position: absolute;
+  opacity: .6;
+  font-size: 30px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.decor:nth-child(1) { top: 12%; left: 12%; }
+.decor:nth-child(2) { top: 20%; right: 14%; animation-delay: 1s; }
+.decor:nth-child(3) { bottom: 15%; left: 18%; animation-delay: 2s; }
+.decor:nth-child(4) { bottom: 20%; right: 12%; animation-delay: 1.5s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(8deg); }
+}
+
+section {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.section-text {
+  color: #a17f8c;
+  margin-bottom: 40px;
+  line-height: 1.8;
+}
+
+/* Love letter */
+
+.letter-section {
+  background: #fff;
+}
+
+.envelope {
+  width: min(330px, 90vw);
+  margin: auto;
+  height: 210px;
+  background: #f0c5d5;
+  border-radius: 8px;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 15px 40px #d9a9bb44;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .3s;
+}
+
+.envelope:hover {
+  transform: translateY(-5px);
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 165px solid transparent;
+  border-right: 165px solid transparent;
+  border-top: 115px solid #e5aec4;
+  border-radius: 8px;
+}
+
+.envelope-label {
+  z-index: 2;
+  background: #fff9fa;
+  padding: 14px 20px;
+  border-radius: 6px;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+}
+
+.letter {
+  display: none;
+  max-width: 600px;
+  margin: 30px auto 0;
+  background: #fffaf7;
+  padding: 40px 30px;
+  border: 1px solid #f4dce5;
+  border-radius: 16px;
+  line-height: 2;
+  box-shadow: 0 10px 30px #d9a9bb22;
+  animation: appear .6s ease;
+}
+
+.letter h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  color: #c77394;
+  margin-bottom: 15px;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Reasons */
+
+.reasons {
+  background: #fff3f6;
+}
+
+.heart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 18px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.reason {
+  background: #fff;
+  border-radius: 18px;
+  padding: 25px 15px;
+  min-height: 155px;
+  box-shadow: 0 6px 20px #e6b6c622;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.reason:hover {
+  transform: translateY(-5px) rotate(-1deg);
+}
+
+.reason .heart {
+  font-size: 35px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.reason p {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.hidden-reason {
+  display: none;
+  color: #c36e90;
+  font-weight: 600;
+}
+
+.reason.active .hidden-reason {
+  display: block;
+}
+
+.reason.active .hint {
+  display: none;
+}
+
+/* Kiss button */
+
+.surprise {
+  background: #fff;
+}
+
+.kiss-btn {
+  background: #f4d4e1;
+  border: none;
+  color: #9b5974;
+  border-radius: 50px;
+  padding: 20px 30px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.kiss-btn:hover {
+  background: #edbfd2;
+  transform: scale(1.05);
+}
+
+.kiss-message {
+  margin-top: 25px;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: #c76e91;
+  min-height: 50px;
+}
+
+/* Ending */
+
+.final {
+  background: linear-gradient(135deg, #f8dce7, #fff4f6);
+  padding: 100px 20px;
+}
+
+.final h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 6vw, 55px);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.final p {
+  line-height: 1.9;
+  max-width: 500px;
+  margin: auto;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  color: #b08a98;
+  font-size: 12px;
+  background: #fff8f9;
+}
+
+/* Falling hearts */
+
+.falling-heart {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  z-index: 1000;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  section { padding: 70px 18px; }
+  .section-title { font-size: 34px; }
+  .letter { padding: 28px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="decor">♡</span>
+  <span class="decor">🌷</span>
+  <span class="decor">✿</span>
+  <span class="decor">♡</span>
+
+  <p class="tag">a little something for you</p>
+
+  <h1>Hey, my <span>favorite</span> girl.</h1>
+
+  <p class="subtitle">
+    I made a little corner of the internet just for you.
+    Because if anyone deserves something sweet, it's you.
+  </p>
+
+  <button class="main-btn" onclick="scrollToLetter()">
+    Open your little surprise ♡
+  </button>
+</div>
+
+<!-- LETTER -->
+<section class="letter-section" id="letterSection">
+  <p class="tag">from my heart</p>
+  <h2 class="section-title">A letter for you</h2>
+  <p class="section-text">There are a few things I want you to know.</p>
+
+  <div class="envelope" onclick="openLetter()">
+    <div class="envelope-label">Open me ♡</div>
+  </div>
+
+  <div class="letter" id="letter">
+    <h3>My love, 💌</h3>
+
+    <p>
+      I don't think you fully understand how special you are to me.
+      Sometimes I find myself smiling at the smallest things because
+      they remind me of you.
+    </p>
+
+    <p>
+      You make ordinary days feel a little more beautiful.
+      Your presence, your smile, your little ways of being you...
+      they mean more to me than I can explain.
+    </p>
+
+    <p>
+      If I could give you one thing, it would be the ability to see
+      yourself through my eyes. Then you'd understand why I think
+      you're so incredibly special.
+    </p>
+
+    <p>
+      Thank you for being you. Thank you for existing.
+      And thank you for being someone my heart chooses, over and over.
+    </p>
+
+    <p style="margin-top:20px; color:#c77394">
+      With love, always ♡
+    </p>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section class="reasons">
+  <p class="tag">little reminders</p>
+  <h2 class="section-title">Reasons I adore you</h2>
+  <p class="section-text">Tap each little heart to reveal something ♡</p>
+
+  <div class="heart-grid">
+
+    <div class="reason" onclick="reveal(this)">
+      <span class="heart">💗</span>
+      <p class="hint">Tap me</p>
+      <p class="hidden-reason">Your smile can make even my worst days better.</p>
+    </div>
+
+    <div class="reason" onclick="reveal(this)">
+      <span class="heart">🌷</span>
+      <p class="hint">Tap me</p>
+      <p class="hidden-reason">I love the little things that make you, YOU.</p>
+    </div>
+
+    <div class="reason" onclick="reveal(this)">
+      <span class="heart">🧸</span>
+      <p class="hint">Tap me</p>
+      <p class="hidden-reason">You make me feel safe being myself.</p>
+    </div>
+
+    <div class="reason" onclick="reveal(this)">
+      <span class="heart">💕</span>
+      <p class="hint">Tap me</p>
+      <p class="hidden-reason">Talking to you is one of my favorite things.</p>
+    </div>
+
+    <div class="reason" onclick="reveal(this)">
+      <span class="heart">✨</span>
+      <p class="hint">Tap me</p>
+      <p class="hidden-reason">You bring magic into the most ordinary moments.</p>
+    </div>
+
+    <div class="reason" onclick="reveal(this)">
+      <span class="heart">💌</span>
+      <p class="hint">Tap me</p>
+      <p class="hidden-reason">If I had to choose again, I'd still want you.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SURPRISE -->
+<section class="surprise">
+  <p class="tag">important business</p>
+  <h2 class="section-title">You need a kiss.</h2>
+  <p class="section-text">Unfortunately, I can't deliver one through the screen...</p>
+
+  <button class="kiss-btn" onclick="sendKisses()">
+    Tap for kisses 💋
+  </button>
+
+  <div class="kiss-message" id="kissMessage"></div>
+</section>
+
+<!-- END -->
+<section class="final">
+  <h2>In case you ever forget...</h2>
+
+  <p>
+    You are loved.<br>
+    You are appreciated.<br>
+    You are someone's favorite person.<br><br>
+    And that someone is me. ♡
+  </p>
+
+  <p style="margin-top:30px; font-size:24px;">🌷 💗 🌷</p>
+</section>
+
+<footer>
+  made with love, just for you ♡
+</footer>
+
+<script>
+function scrollToLetter() {
+  document.getElementById("letterSection").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function openLetter() {
+  const letter = document.getElementById("letter");
+
+  if (letter.style.display === "block") {
+    letter.style.display = "none";
+  } else {
+    letter.style.display = "block";
+  }
+}
+
+function reveal(card) {
+  card.classList.toggle("active");
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "falling-heart";
+
+  const hearts = ["💗", "💖", "💕", "💘", "💝", "❤️", "🌷"];
+  heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (18 + Math.random() * 25) + "px";
+  heart.style.animationDuration = (2 + Math.random() * 3) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 5000);
+}
+
+function sendKisses() {
+  document.getElementById("kissMessage").innerHTML =
+    "Mwahhh 💋💋💋 sending you a million kisses!";
+
+  for (let i = 0; i < 35; i++) {
+    setTimeout(createHeart, i * 90);
+  }
+}
+</script>
+
+</body>
+</html>
+
+
