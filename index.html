@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Baby ❤️</title>
+<title>Malwina ❤️</title>
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
@@ -30,7 +30,6 @@ body {
     --red: #a92342;
     --soft: #e7a0ae;
     --muted: #c7aeb4;
-    --panel: #1d1116;
 }
 
 section {
@@ -46,6 +45,7 @@ h1, h2 {
 h1 {
     font-size: clamp(3.5rem, 10vw, 6rem);
     color: #f0b4c0;
+    letter-spacing: 5px;
 }
 
 h2 {
@@ -98,7 +98,7 @@ button:hover {
 }
 
 .hero h1 {
-    margin: 25px 0;
+    margin: 30px 0;
 }
 
 .hero p {
@@ -245,33 +245,48 @@ footer {
     .card {
         padding: 23px;
     }
+
+    h1 {
+        letter-spacing: 3px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<!-- OPENING -->
+<!-- COVER PAGE -->
 <section class="hero">
-    <div class="eyebrow">Something I wanted you to have</div>
 
-    <h1>For you, Baby.</h1>
+    <div class="eyebrow">
+        A little something for you
+    </div>
+
+    <h1>MALWINA</h1>
 
     <p>
-        Not a grand gesture or anything complicated.
-        Just a little reminder of how much you mean to me.
+        Made with love, appreciation and a little thought
+        of everything I look forward to sharing with you.
     </p>
 
     <div class="heart">♥</div>
 
     <button onclick="goTo('appreciation')">
-        Take a look
+        Open your page
     </button>
+
+    <div style="margin-top:35px; font-size:12px;
+                letter-spacing:3px; color:#c7aeb4;">
+        WITH LOVE, BABY
+    </div>
+
 </section>
 
 <!-- APPRECIATION -->
 <section class="story" id="appreciation">
+
     <div class="content">
+
         <h2>Things I want you to know.</h2>
 
         <div class="card">
@@ -308,15 +323,20 @@ footer {
                 having a screen between us.
             </p>
         </div>
+
     </div>
+
 </section>
 
-<!-- LETTER -->
+<!-- LOVE LETTER -->
 <section class="letter">
+
     <div class="content">
+
         <h2>Something from me to you.</h2>
 
         <div class="card">
+
             <p>
                 Dear Baby,
                 <br><br>
@@ -350,14 +370,21 @@ footer {
                 baby girl, and you are loved. Never forget that.
             </p>
 
-            <div class="signature">With love, always. ❤️</div>
+            <div class="signature">
+                With love, always. ❤️
+            </div>
+
         </div>
+
     </div>
+
 </section>
 
-<!-- SECRET -->
+<!-- SECRET PASSWORD -->
 <section class="secret">
+
     <div class="content">
+
         <h2>Just between us.</h2>
 
         <p>
@@ -366,6 +393,7 @@ footer {
         </p>
 
         <div class="card" style="text-align:center;">
+
             <div style="font-size:30px;">🔒</div>
 
             <input
@@ -374,14 +402,20 @@ footer {
                 placeholder="Your password"
             >
 
-            <button onclick="unlock()">Unlock</button>
+            <button onclick="unlock()">
+                Unlock
+            </button>
 
-            <p id="wrong" style="display:none;color:#ef8298;">
+            <p id="wrong"
+               style="display:none;color:#ef8298;">
                 Not quite. Try again.
             </p>
 
             <div id="secretMessage">
-                <h2 style="margin-top:20px;">One more thing...</h2>
+
+                <h2 style="margin-top:20px;">
+                    One more thing...
+                </h2>
 
                 <p>
                     No matter how far apart we are right now,
@@ -391,14 +425,20 @@ footer {
                     <br><br>
                     I'm really glad it's you.
                 </p>
+
             </div>
+
         </div>
+
     </div>
+
 </section>
 
 <!-- FINAL QUESTION -->
 <section class="surprise">
+
     <div class="content">
+
         <div class="heart" style="font-size:35px;">♥</div>
 
         <h2>One question.</h2>
@@ -409,12 +449,21 @@ footer {
         </p>
 
         <div style="margin-top:25px;">
-            <button onclick="answer()">I'd love that ❤️</button>
-            <button onclick="answer()">Of course, Baby.</button>
+
+            <button onclick="answer()">
+                I'd love that ❤️
+            </button>
+
+            <button onclick="answer()">
+                Of course, Baby.
+            </button>
+
         </div>
 
         <div id="answer"></div>
+
     </div>
+
 </section>
 
 <footer>
@@ -423,21 +472,30 @@ footer {
 
 <script>
 
-// CHANGE THE PASSWORD HERE IF YOU WANT
+// SECRET PASSWORD
 const SECRET_PASSWORD = "baby";
 
+// NAVIGATION
 function goTo(id) {
     document.getElementById(id).scrollIntoView({
         behavior: "smooth"
     });
 }
 
+// PASSWORD CHECK
 function unlock() {
-    const entered = document.getElementById("password").value;
-    const secret = document.getElementById("secretMessage");
-    const wrong = document.getElementById("wrong");
+
+    const entered =
+        document.getElementById("password").value;
+
+    const secret =
+        document.getElementById("secretMessage");
+
+    const wrong =
+        document.getElementById("wrong");
 
     if (entered.toLowerCase() === SECRET_PASSWORD.toLowerCase()) {
+
         secret.style.display = "block";
         wrong.style.display = "none";
 
@@ -445,21 +503,29 @@ function unlock() {
             behavior: "smooth",
             block: "center"
         });
+
     } else {
+
         wrong.style.display = "block";
+
     }
 }
 
+// FINAL QUESTION
 function answer() {
+
     document.getElementById("answer").textContent =
         "I can't wait for that day. Until then, I'm grateful for every moment we get to share. ❤️";
 
     celebrate();
+
 }
 
+// FLOATING DECORATIONS
 const decorations = ["♥", "♡", "🌹"];
 
 function floatDecoration() {
+
     const item = document.createElement("div");
 
     item.className = "floating";
@@ -468,20 +534,29 @@ function floatDecoration() {
         decorations[Math.floor(Math.random() * decorations.length)];
 
     item.style.left = Math.random() * 100 + "vw";
-    item.style.fontSize = (14 + Math.random() * 15) + "px";
-    item.style.animationDuration = (7 + Math.random() * 5) + "s";
+
+    item.style.fontSize =
+        (14 + Math.random() * 15) + "px";
+
+    item.style.animationDuration =
+        (7 + Math.random() * 5) + "s";
 
     document.body.appendChild(item);
 
     setTimeout(() => item.remove(), 12000);
+
 }
 
+// EXTRA HEARTS WHEN SHE ANSWERS
 function celebrate() {
+
     for (let i = 0; i < 18; i++) {
         setTimeout(floatDecoration, i * 120);
     }
+
 }
 
+// CREATE SUBTLE FLOATING DECORATIONS
 setInterval(floatDecoration, 1100);
 
 </script>
