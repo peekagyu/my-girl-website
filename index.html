@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Malwina ❤️</title>
+<title>For Baby ❤️</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -15,60 +15,65 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
-    background: #100609;
-    color: #fff0f2;
-    font-family: 'Poppins', sans-serif;
+    background: #10090c;
+    color: #f8e9ec;
+    font-family: 'DM Sans', sans-serif;
     overflow-x: hidden;
 }
 
 :root {
-    --red: #e32645;
-    --dark-red: #690d24;
-    --pink: #ff8fa3;
+    --red: #a92342;
+    --soft: #e7a0ae;
+    --muted: #c7aeb4;
+    --panel: #1d1116;
 }
 
 section {
-    padding: 85px 20px;
+    padding: 95px 22px;
     text-align: center;
 }
 
 h1, h2 {
-    font-family: 'Great Vibes', cursive;
-    font-weight: normal;
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: clamp(3.5rem, 10vw, 6rem);
+    color: #f0b4c0;
 }
 
 h2 {
-    font-size: 3rem;
-    color: var(--pink);
-    margin-bottom: 20px;
+    font-size: clamp(2.2rem, 6vw, 3.3rem);
+    color: var(--soft);
+    margin-bottom: 22px;
 }
 
 p {
-    line-height: 1.9;
-    color: #f5dce1;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 2;
 }
 
 button {
-    border: none;
-    border-radius: 30px;
-    padding: 13px 28px;
     background: var(--red);
     color: white;
+    border: 1px solid #c34a65;
+    padding: 13px 25px;
+    border-radius: 30px;
     font-family: inherit;
-    font-size: 15px;
     cursor: pointer;
-    transition: .3s;
+    font-size: 14px;
+    transition: .25s;
     margin: 8px;
 }
 
 button:hover {
-    background: #ff5573;
-    transform: scale(1.06);
+    background: #c43b5b;
+    transform: translateY(-2px);
 }
 
 .hero {
@@ -77,92 +82,102 @@ button:hover {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 30px 20px;
+    padding: 30px;
     background:
-        radial-gradient(circle at top, #571021 0%, transparent 55%),
-        linear-gradient(145deg, #100609, #240711);
+        radial-gradient(ellipse at top, #501a2a 0%, transparent 65%),
+        #10090c;
 }
 
-.hero .small {
-    color: var(--pink);
-    letter-spacing: 4px;
+.eyebrow {
     text-transform: uppercase;
-    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--soft);
+    font-size: 11px;
 }
 
-.hero h1 {
-    font-size: clamp(4rem, 12vw, 7rem);
-    color: #ff8fa3;
-    margin: 15px 0;
-    text-shadow: 0 0 30px #e3264570;
-}
+.hero h1 { margin: 25px 0; }
 
 .hero p {
-    max-width: 550px;
+    max-width: 480px;
     margin-bottom: 25px;
 }
 
 .heart {
-    color: #ff496b;
-    animation: pulse 1.5s infinite;
+    color: #e75b79;
+    font-size: 26px;
+    animation: heartbeat 2s infinite;
 }
 
-@keyframes pulse {
-    50% { transform: scale(1.3); }
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
 }
 
 .content {
-    max-width: 750px;
+    max-width: 700px;
     margin: auto;
 }
 
-.card {
-    background: linear-gradient(145deg, #2b0b16, #18070d);
-    border: 1px solid #8f233d;
-    border-radius: 22px;
-    padding: 30px;
-    margin: 25px auto;
-    box-shadow: 0 10px 35px #0005;
-}
-
 .story {
-    background: #1c080f;
+    background: #160c11;
 }
 
-.story .card {
-    max-width: 680px;
-}
-
-.story-icon {
-    font-size: 2.5rem;
-    margin-bottom: 15px;
-}
-
-.letter {
-    background: linear-gradient(145deg, #350b1b, #16070d);
-}
-
-.letter p {
-    font-size: 16px;
+.card {
+    background: linear-gradient(140deg, #28141c, #1a1015);
+    border: 1px solid #48212e;
+    border-radius: 17px;
+    padding: 30px;
+    margin: 20px auto;
     text-align: left;
 }
 
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #e9b0bc;
+    font-weight: 400;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card .symbol {
+    font-size: 24px;
+    margin-bottom: 14px;
+}
+
+.letter {
+    background: #10090c;
+}
+
+.letter .card {
+    padding: 38px;
+}
+
+.letter p {
+    text-align: left;
+}
+
+.signature {
+    color: var(--soft);
+    margin-top: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+}
+
 .secret {
-    background: #0b0508;
+    background: #160c11;
 }
 
 input {
     display: block;
     width: 100%;
-    max-width: 330px;
+    max-width: 320px;
     margin: 20px auto;
     padding: 14px;
-    border: 1px solid #a62b48;
-    border-radius: 12px;
-    background: #240b14;
+    background: #10090c;
+    border: 1px solid #713247;
+    border-radius: 10px;
     color: white;
-    font-family: inherit;
     text-align: center;
+    font-family: inherit;
     outline: none;
 }
 
@@ -172,230 +187,232 @@ input {
 }
 
 .surprise {
-    background: radial-gradient(circle, #4a0d20, #100609 75%);
-    min-height: 75vh;
+    min-height: 80vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    background: radial-gradient(ellipse, #471726, #10090c 75%);
 }
 
-.surprise h2 {
-    font-size: clamp(3rem, 9vw, 5rem);
+.surprise p {
+    max-width: 500px;
+    font-size: 17px;
 }
 
 #answer {
-    color: #ff9aaf;
     margin-top: 25px;
-    min-height: 45px;
-    font-size: 18px;
+    color: var(--soft);
+    min-height: 55px;
+    line-height: 1.8;
 }
 
 footer {
-    text-align: center;
     padding: 30px;
-    background: #080306;
-    color: #d58b9b;
-    font-size: 13px;
+    text-align: center;
+    background: #090508;
+    color: #a9848d;
+    font-size: 12px;
 }
 
 .floating {
     position: fixed;
     bottom: -30px;
     pointer-events: none;
-    z-index: 10;
+    z-index: 5;
     animation: floatUp linear forwards;
-    opacity: .75;
+    opacity: .5;
 }
 
 @keyframes floatUp {
-    from {
-        transform: translateY(0) rotate(0deg);
-        opacity: .8;
-    }
     to {
-        transform: translateY(-110vh) rotate(360deg);
+        transform: translateY(-110vh) rotate(240deg);
         opacity: 0;
     }
 }
 
-.divider {
-    color: #e32645;
-    font-size: 25px;
-    margin: 20px;
+@media (max-width: 500px) {
+    section { padding: 75px 18px; }
+    .card { padding: 23px; }
 }
 </style>
 </head>
 
 <body>
 
-<!-- WELCOME -->
+<!-- OPENING -->
 <section class="hero">
-    <div class="small">A little something for someone special</div>
-    <h1>Malwina</h1>
+    <div class="eyebrow">Something I wanted you to have</div>
+
+    <h1>For you, Baby.</h1>
+
     <p>
-        To my beautiful girl, my Baby.
-        This little corner of the internet belongs to you.
-        Every word here is a reminder that you are special to me.
+        Not a grand gesture or anything complicated.
+        Just a little reminder of how much you mean to me.
     </p>
-    <div class="heart" style="font-size:45px;">♥</div>
-    <button onclick="document.getElementById('story').scrollIntoView()">
-        Open your surprise ❤️
+
+    <div class="heart">♥</div>
+
+    <button onclick="goTo('appreciation')">
+        Take a look
     </button>
 </section>
 
-<!-- OUR STORY -->
-<section class="story" id="story">
+<!-- APPRECIATION -->
+<section class="story" id="appreciation">
     <div class="content">
-        <h2>Our little story</h2>
-        <div class="divider">♥ ✦ ♥</div>
+        <h2>Things I want you to know.</h2>
 
         <div class="card">
-            <div class="story-icon">📱❤️</div>
-            <h3>It started on TikTok</h3>
+            <div class="symbol">01</div>
+            <h3>I appreciate you.</h3>
             <p>
-                Who would have thought that an ordinary platform
-                like TikTok could lead me to someone as special
-                as you?
-                Out of all the people in the world, somehow
-                our paths crossed.
+                I appreciate the time you give me, the conversations
+                we share, the little things you do and the person
+                you are. I don't ever want you to feel like your
+                presence in my life goes unnoticed.
             </p>
         </div>
 
         <div class="card">
-            <div class="story-icon">💬</div>
-            <h3>From strangers to something special</h3>
+            <div class="symbol">02</div>
+            <h3>You mean a lot to me.</h3>
             <p>
-                We started talking, sharing moments, laughing
-                and getting to know each other.
-                Slowly, a connection grew into something
-                that means so much to me.
+                I love having you in my life. Even on ordinary days,
+                knowing that I have you makes things feel a little
+                better. I hope I make you feel as valued and
+                appreciated as you make me feel.
             </p>
         </div>
 
         <div class="card">
-            <div class="story-icon">📹💕</div>
-            <h3>Even miles apart</h3>
+            <div class="symbol">03</div>
+            <h3>I'm looking forward to us.</h3>
             <p>
-                We may not have met in person yet, but that
-                doesn't make what we share any less meaningful.
-                Through messages and video calls, we've found
-                ways to feel close even when we're far apart.
-            </p>
-        </div>
-
-        <div class="card">
-            <div class="story-icon">🌹</div>
-            <h3>Our next chapter</h3>
-            <p>
-                One day, I hope the distance between us will
-                become just another part of our story.
-                Until then, let's keep making memories,
-                one conversation at a time.
+                There's something special about knowing that
+                there's still so much we haven't experienced
+                together. I look forward to the day we can finally
+                be in the same place, spend time together, laugh,
+                talk and enjoy the simplest moments without
+                having a screen between us.
             </p>
         </div>
     </div>
 </section>
 
-<!-- LOVE LETTER -->
+<!-- LETTER -->
 <section class="letter">
     <div class="content">
-        <h2>A letter for my Baby</h2>
+        <h2>Something from me to you.</h2>
 
         <div class="card">
             <p>
-                My dearest Malwina,
+                Baby,
                 <br><br>
-                I don't know how to explain how happy I am
-                that our paths crossed. You came into my life
-                through something as simple as TikTok, yet
-                you've become someone I genuinely cherish.
+                I don't think I tell you enough how much I appreciate
+                you. I love you, and I hope you never have to
+                question that.
                 <br><br>
-                Even though we haven't met in person, I love
-                the little moments we share, our conversations,
-                our laughs and the time we spend getting to
-                know each other.
+                I appreciate having someone like you to talk to,
+                someone whose presence has become such a lovely
+                part of my days. I love the conversations, the
+                laughs, the little moments and even the ordinary
+                things we get to share.
                 <br><br>
-                I hope you never doubt how special you are.
-                You deserve kindness, peace, laughter and all
-                the beautiful things this world has to offer.
+                I know we haven't had the chance to meet and spend
+                time together in person yet, but I genuinely look
+                forward to that day. I think about all the things
+                we'll get to do, the places we'll go and the memories
+                we'll finally get to make side by side.
                 <br><br>
-                **You deserve all the happiness in the world,
-                baby girl, and you are loved. Never forget that.**
+                Until then, I want you to know that I don't take
+                you for granted. I'm grateful for you, proud to
+                have you in my life, and excited about everything
+                still ahead of us.
                 <br><br>
-                With lots of love,
-                <br>
-                Yours ❤️
+                You deserve all the happiness in the world,
+                baby girl, and you are loved. Never forget that.
             </p>
+
+            <div class="signature">With love, always. ❤️</div>
         </div>
     </div>
 </section>
 
-<!-- SECRET PASSWORD -->
+<!-- SECRET -->
 <section class="secret">
     <div class="content">
-        <h2>A little secret 🔐</h2>
+        <h2>Just between us.</h2>
+
         <p>
-            There's something waiting for you behind this
-            little door. But first, you need the password.
+            There's one more little message waiting for you.
+            Enter the password to see it.
         </p>
 
-        <div class="card">
-            <div style="font-size:40px;">🔒</div>
+        <div class="card" style="text-align:center;">
+            <div style="font-size:30px;">🔒</div>
+
             <input
                 type="password"
                 id="password"
-                placeholder="Enter your secret password"
+                placeholder="Your password"
             >
-            <button onclick="unlock()">Unlock my secret ❤️</button>
 
-            <p id="wrong" style="color:#ff758e;display:none;">
-                Oops! That's not the password, Baby. Try again.
+            <button onclick="unlock()">Unlock</button>
+
+            <p id="wrong" style="display:none;color:#ef8298;">
+                Not quite. Try again.
             </p>
 
             <div id="secretMessage">
-                <h2>Surprise, Baby! 💋</h2>
+                <h2 style="margin-top:20px;">One more thing...</h2>
                 <p>
-                    If you could see yourself through my eyes,
-                    you would understand just how precious you are.
-                    Keep smiling, keep shining and never forget
-                    that someone out here cares about you so much.
+                    No matter how far apart we are right now,
+                    I hope you know that you have someone who
+                    genuinely cares about you, supports you
+                    and wants to see you happy.
+                    <br><br>
+                    I'm really glad it's you.
                 </p>
-                <div style="font-size:45px;margin-top:15px;">❤️🌹❤️</div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- FINAL SURPRISE -->
+<!-- FINAL QUESTION -->
 <section class="surprise">
     <div class="content">
-        <div style="font-size:45px;">💍❤️</div>
-        <h2>One last question, Baby...</h2>
+        <div class="heart" style="font-size:35px;">♥</div>
 
-        <p style="font-size:19px;margin:20px 0;">
-            Will you keep making beautiful memories with me
-            and see where our little love story takes us?
+        <h2>One question.</h2>
+
+        <p>
+            When we finally get to spend time together in person,
+            will you let me make some beautiful memories with you?
         </p>
 
-        <button onclick="sayYes()">YES, BABY! ❤️</button>
-        <button onclick="sayYes()">OF COURSE! 💋</button>
+        <div style="margin-top:25px;">
+            <button onclick="answer()">I'd love that ❤️</button>
+            <button onclick="answer()">Of course, Baby.</button>
+        </div>
 
         <div id="answer"></div>
     </div>
 </section>
 
 <footer>
-    Made with love, just for Malwina ❤️
-    <br>
-    You are loved, Baby. Always remember that.
+    Made with love. Just for you. ❤️
 </footer>
 
 <script>
-// CHANGE THIS PASSWORD IF YOU WANT
 const SECRET_PASSWORD = "baby";
 
-// PASSWORD FUNCTION
+function goTo(id) {
+    document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
 function unlock() {
     const entered = document.getElementById("password").value;
     const secret = document.getElementById("secretMessage");
@@ -404,45 +421,42 @@ function unlock() {
     if (entered.toLowerCase() === SECRET_PASSWORD.toLowerCase()) {
         secret.style.display = "block";
         wrong.style.display = "none";
-        document.getElementById("password").value = "";
-        secret.scrollIntoView({behavior: "smooth", block: "center"});
+        secret.scrollIntoView({ behavior: "smooth", block: "center" });
     } else {
         wrong.style.display = "block";
     }
 }
 
-// SURPRISE ANSWER
-function sayYes() {
-    document.getElementById("answer").innerHTML =
-        "YAAAAAY! ❤️ Here's to us, Baby. One day at a time, one beautiful memory at a time. I can't wait for our next chapter! 🌹";
-    createHearts();
+function answer() {
+    document.getElementById("answer").textContent =
+        "I can't wait for that day. Until then, I'm grateful for every moment we get to share. ❤️";
+    celebrate();
 }
 
-// FLOATING HEARTS AND FLOWERS
-const decorations = ["❤️", "💕", "🌹", "💗", "✨", "🌸"];
+const decorations = ["♥", "♡", "🌹"];
 
-function createDecoration() {
+function floatDecoration() {
     const item = document.createElement("div");
     item.className = "floating";
     item.textContent =
         decorations[Math.floor(Math.random() * decorations.length)];
 
     item.style.left = Math.random() * 100 + "vw";
-    item.style.fontSize = (15 + Math.random() * 22) + "px";
-    item.style.animationDuration = (5 + Math.random() * 5) + "s";
+    item.style.fontSize = (14 + Math.random() * 15) + "px";
+    item.style.animationDuration = (7 + Math.random() * 5) + "s";
 
     document.body.appendChild(item);
 
-    setTimeout(() => item.remove(), 10000);
+    setTimeout(() => item.remove(), 12000);
 }
 
-function createHearts() {
-    for (let i = 0; i < 20; i++) {
-        setTimeout(createDecoration, i * 100);
+function celebrate() {
+    for (let i = 0; i < 18; i++) {
+        setTimeout(floatDecoration, i * 120);
     }
 }
 
-setInterval(createDecoration, 650);
+setInterval(floatDecoration, 1100);
 </script>
 
 </body>
