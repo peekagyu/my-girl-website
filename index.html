@@ -15,7 +15,9 @@
     box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     background: #10090c;
@@ -95,7 +97,9 @@ button:hover {
     font-size: 11px;
 }
 
-.hero h1 { margin: 25px 0; }
+.hero h1 {
+    margin: 25px 0;
+}
 
 .hero p {
     max-width: 480px;
@@ -109,7 +113,9 @@ button:hover {
 }
 
 @keyframes heartbeat {
-    50% { transform: scale(1.2); }
+    50% {
+        transform: scale(1.2);
+    }
 }
 
 .content {
@@ -232,8 +238,13 @@ footer {
 }
 
 @media (max-width: 500px) {
-    section { padding: 75px 18px; }
-    .card { padding: 23px; }
+    section {
+        padding: 75px 18px;
+    }
+
+    .card {
+        padding: 23px;
+    }
 }
 </style>
 </head>
@@ -307,29 +318,34 @@ footer {
 
         <div class="card">
             <p>
-                Baby,
+                Dear Baby,
                 <br><br>
+
                 I don't think I tell you enough how much I appreciate
                 you. I love you, and I hope you never have to
                 question that.
                 <br><br>
+
                 I appreciate having someone like you to talk to,
                 someone whose presence has become such a lovely
                 part of my days. I love the conversations, the
                 laughs, the little moments and even the ordinary
                 things we get to share.
                 <br><br>
+
                 I know we haven't had the chance to meet and spend
                 time together in person yet, but I genuinely look
                 forward to that day. I think about all the things
                 we'll get to do, the places we'll go and the memories
                 we'll finally get to make side by side.
                 <br><br>
+
                 Until then, I want you to know that I don't take
                 you for granted. I'm grateful for you, proud to
                 have you in my life, and excited about everything
                 still ahead of us.
                 <br><br>
+
                 You deserve all the happiness in the world,
                 baby girl, and you are loved. Never forget that.
             </p>
@@ -366,6 +382,7 @@ footer {
 
             <div id="secretMessage">
                 <h2 style="margin-top:20px;">One more thing...</h2>
+
                 <p>
                     No matter how far apart we are right now,
                     I hope you know that you have someone who
@@ -405,6 +422,8 @@ footer {
 </footer>
 
 <script>
+
+// CHANGE THE PASSWORD HERE IF YOU WANT
 const SECRET_PASSWORD = "baby";
 
 function goTo(id) {
@@ -421,7 +440,11 @@ function unlock() {
     if (entered.toLowerCase() === SECRET_PASSWORD.toLowerCase()) {
         secret.style.display = "block";
         wrong.style.display = "none";
-        secret.scrollIntoView({ behavior: "smooth", block: "center" });
+
+        secret.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
     } else {
         wrong.style.display = "block";
     }
@@ -430,6 +453,7 @@ function unlock() {
 function answer() {
     document.getElementById("answer").textContent =
         "I can't wait for that day. Until then, I'm grateful for every moment we get to share. ❤️";
+
     celebrate();
 }
 
@@ -437,7 +461,9 @@ const decorations = ["♥", "♡", "🌹"];
 
 function floatDecoration() {
     const item = document.createElement("div");
+
     item.className = "floating";
+
     item.textContent =
         decorations[Math.floor(Math.random() * decorations.length)];
 
@@ -457,6 +483,7 @@ function celebrate() {
 }
 
 setInterval(floatDecoration, 1100);
+
 </script>
 
 </body>
